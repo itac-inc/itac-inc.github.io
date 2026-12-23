@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://itac-inc.github.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://itac-inc.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://itac-inc.github.io/en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://itac-inc.github.io/zh.html"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://itac-inc.github.io/en.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://itac-inc.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://itac-inc.github.io/en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://itac-inc.github.io/zh.html"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://itac-inc.github.io/zh.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://itac-inc.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://itac-inc.github.io/en.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://itac-inc.github.io/zh.html"/>
@@ -26,10 +26,14 @@
   </url>
   <url>
     <loc>https://itac-inc.github.io/snow-removal-robot.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://itac-inc.github.io/lawn-mowing-robot.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://itac-inc.github.io/hokkaido-robot-guide.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
